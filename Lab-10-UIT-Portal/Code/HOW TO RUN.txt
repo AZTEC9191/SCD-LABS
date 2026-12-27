@@ -1,0 +1,6 @@
+RUN IN POWERSHELL
+python -m http.server 8000
+
+PASTE ON CHROME 
+
+http://localhost:8000

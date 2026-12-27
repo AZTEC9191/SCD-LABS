@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: uit-portal-demo
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
