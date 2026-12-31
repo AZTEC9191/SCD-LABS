@@ -1,0 +1,108 @@
+{
+  "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+  "time_slots": ["09:00-10:00", "10:00-11:00", "11:00-12:00", "12:00-13:00"],
+  "sections": [
+    {"section_id": "SE-A", "size": 40},
+    {"section_id": "SE-B", "size": 35}
+  ],
+  "instructors": [
+    {
+      "instructor_id": "INS-01",
+      "name": "Dr. Ayesha Khan",
+      "assigned_courses": ["SCD", "DB"],
+      "available_slots": {
+        "Monday": ["09:00-10:00", "10:00-11:00", "11:00-12:00", "12:00-13:00"],
+        "Tuesday": ["09:00-10:00", "10:00-11:00", "11:00-12:00", "12:00-13:00"],
+        "Wednesday": ["09:00-10:00", "10:00-11:00", "11:00-12:00"],
+        "Thursday": ["09:00-10:00", "10:00-11:00", "11:00-12:00", "12:00-13:00"],
+        "Friday": ["09:00-10:00", "10:00-11:00", "11:00-12:00"]
+      }
+    },
+    {
+      "instructor_id": "INS-02",
+      "name": "Prof. Bilal Ahmed",
+      "assigned_courses": ["COAL", "AI"],
+      "available_slots": {
+        "Monday": ["09:00-10:00", "10:00-11:00", "11:00-12:00", "12:00-13:00"],
+        "Tuesday": ["09:00-10:00", "10:00-11:00", "11:00-12:00", "12:00-13:00"],
+        "Wednesday": ["09:00-10:00", "10:00-11:00", "11:00-12:00", "12:00-13:00"],
+        "Thursday": ["09:00-10:00", "10:00-11:00", "11:00-12:00"],
+        "Friday": ["09:00-10:00", "10:00-11:00", "11:00-12:00", "12:00-13:00"]
+      }
+    },
+    {
+      "instructor_id": "INS-03",
+      "name": "Dr. Sana Tariq",
+      "assigned_courses": ["SPM"],
+      "available_slots": {
+        "Monday": ["09:00-10:00", "10:00-11:00", "11:00-12:00", "12:00-13:00"],
+        "Tuesday": ["09:00-10:00", "10:00-11:00", "11:00-12:00", "12:00-13:00"],
+        "Wednesday": ["10:00-11:00", "11:00-12:00", "12:00-13:00"],
+        "Thursday": ["09:00-10:00", "10:00-11:00", "11:00-12:00", "12:00-13:00"],
+        "Friday": ["09:00-10:00", "10:00-11:00"]
+      }
+    }
+  ],
+  "classrooms": [
+    {"room_number": "R-101", "capacity": 45, "room_type": "Lecture"},
+    {"room_number": "R-102", "capacity": 35, "room_type": "Lecture"},
+    {"room_number": "Lab-1", "capacity": 45, "room_type": "Lab"}
+  ],
+  "courses": [
+    {
+      "course_code": "SCD",
+      "title": "Software Construction & Development",
+      "credit_hours": 4,
+      "theory_sessions": 3,
+      "lab_sessions": 1,
+      "instructor_id": "INS-01",
+      "section": "SE-A",
+      "section_size": 40
+    },
+    {
+      "course_code": "COAL",
+      "title": "Computer Org. & Assembly Language",
+      "credit_hours": 3,
+      "theory_sessions": 3,
+      "lab_sessions": 0,
+      "instructor_id": "INS-02",
+      "section": "SE-A",
+      "section_size": 40
+    },
+    {
+      "course_code": "SPM",
+      "title": "Software Project Management",
+      "credit_hours": 3,
+      "theory_sessions": 3,
+      "lab_sessions": 0,
+      "instructor_id": "INS-03",
+      "section": "SE-B",
+      "section_size": 35
+    },
+    {
+      "course_code": "DB",
+      "title": "Database Systems",
+      "credit_hours": 3,
+      "theory_sessions": 3,
+      "lab_sessions": 0,
+      "instructor_id": "INS-01",
+      "section": "SE-B",
+      "section_size": 35
+    },
+    {
+      "course_code": "AI",
+      "title": "Artificial Intelligence",
+      "credit_hours": 3,
+      "theory_sessions": 3,
+      "lab_sessions": 0,
+      "instructor_id": "INS-02",
+      "section": "SE-A",
+      "section_size": 40
+    }
+  ],
+  "conflict_demo_notes": [
+    "Assigning SE-A (size 40) to R-102 (capacity 35) triggers a room capacity conflict.",
+    "Assigning SCD Lab to R-101 (Lecture) triggers a room type conflict.",
+    "Assigning Dr. Ayesha Khan (INS-01) on Wednesday 12:00-13:00 triggers an availability conflict."
+  ]
+}
